@@ -1,0 +1,1570 @@
+{
+  "seed": 42,
+  "dataset": "MIT-BIH Arrhythmia Database 1.0.0 (PhysioNet)",
+  "fs_hz": 360,
+  "bandpass_hz": [
+    0.5,
+    40.0
+  ],
+  "records_used": 44,
+  "records_excluded": [
+    102,
+    104,
+    107,
+    217
+  ],
+  "split_records": {
+    "test": [
+      103,
+      123,
+      201,
+      210,
+      212,
+      223
+    ],
+    "val": [
+      113,
+      121,
+      202,
+      203,
+      208,
+      234
+    ],
+    "train": [
+      100,
+      101,
+      105,
+      106,
+      108,
+      109,
+      111,
+      112,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      122,
+      124,
+      200,
+      205,
+      207,
+      209,
+      213,
+      214,
+      215,
+      219,
+      220,
+      221,
+      222,
+      228,
+      230,
+      231,
+      232,
+      233
+    ]
+  },
+  "n_beats": 99999,
+  "n_features": 52,
+  "feature_names": [
+    "r_amplitude",
+    "max_amplitude",
+    "min_amplitude",
+    "peak_to_peak",
+    "mean_amplitude",
+    "std_amplitude",
+    "qrs_energy",
+    "qrs_energy_ratio",
+    "total_energy",
+    "abs_area",
+    "pre_r_area",
+    "post_r_area",
+    "area_ratio",
+    "max_slope",
+    "cum_abs_slope",
+    "zero_crossings",
+    "skewness",
+    "kurtosis",
+    "q_amplitude",
+    "s_amplitude",
+    "t_amplitude",
+    "p_amplitude",
+    "r_to_p2p_ratio",
+    "r_to_t_ratio",
+    "asymmetry",
+    "qrs_width_ms",
+    "rr_pre_ms",
+    "rr_post_ms",
+    "rr_local_mean_ms",
+    "rr_local_std_ms",
+    "rr_ratio_pre",
+    "rr_ratio_post",
+    "rr_abs_diff_ms",
+    "rr_pre_to_prev",
+    "rr_post_to_pre",
+    "rr_prev_change",
+    "hr_bpm",
+    "rmssd5_ms",
+    "psd_vlf_power",
+    "psd_lf_power",
+    "psd_hf_power",
+    "psd_total_power",
+    "psd_lf_ratio",
+    "psd_hf_ratio",
+    "psd_hf_lf_ratio",
+    "psd_centroid_hz",
+    "psd_dominant_hz",
+    "psd_entropy",
+    "haar_d1_energy_ratio",
+    "haar_d2_energy_ratio",
+    "haar_d3_energy_ratio",
+    "haar_a3_energy_ratio"
+  ],
+  "class_distribution": {
+    "N": 89490,
+    "S": 2704,
+    "V": 6695,
+    "Q": 318,
+    "F": 792
+  },
+  "split_counts": {
+    "train": {
+      "N": 64601,
+      "S": 2437,
+      "V": 4571,
+      "F": 398,
+      "Q": 265
+    },
+    "val": {
+      "N": 12479,
+      "S": 111,
+      "V": 1412,
+      "F": 371,
+      "Q": 24
+    },
+    "test": {
+      "N": 12410,
+      "S": 156,
+      "V": 712,
+      "F": 23,
+      "Q": 29
+    }
+  },
+  "detection": {
+    "reference_beats": 101630,
+    "detected_beats": 101644,
+    "TP": 100036,
+    "FP": 1608,
+    "FN": 1594,
+    "sensitivity": 0.9843156548263308,
+    "positive_predictivity": 0.9841800794931329,
+    "f1": 0.9842478624910219,
+    "tolerance_s": 0.15,
+    "per_record": [
+      {
+        "record_id": 100,
+        "lead": "MLII",
+        "reference_beats": 2273,
+        "detected_beats": 2273,
+        "TP": 2273,
+        "FP": 0,
+        "FN": 0,
+        "sensitivity": 1.0,
+        "positive_predictivity": 1.0,
+        "f1": 1.0
+      },
+      {
+        "record_id": 101,
+        "lead": "MLII",
+        "reference_beats": 1873,
+        "detected_beats": 1869,
+        "TP": 1867,
+        "FP": 2,
+        "FN": 6,
+        "sensitivity": 0.9968,
+        "positive_predictivity": 0.99893,
+        "f1": 0.99786
+      },
+      {
+        "record_id": 103,
+        "lead": "MLII",
+        "reference_beats": 2090,
+        "detected_beats": 2081,
+        "TP": 2081,
+        "FP": 0,
+        "FN": 9,
+        "sensitivity": 0.99569,
+        "positive_predictivity": 1.0,
+        "f1": 0.99784
+      },
+      {
+        "record_id": 105,
+        "lead": "MLII",
+        "reference_beats": 2690,
+        "detected_beats": 2684,
+        "TP": 2566,
+        "FP": 118,
+        "FN": 124,
+        "sensitivity": 0.9539,
+        "positive_predictivity": 0.95604,
+        "f1": 0.95497
+      },
+      {
+        "record_id": 106,
+        "lead": "MLII",
+        "reference_beats": 2057,
+        "detected_beats": 1966,
+        "TP": 1965,
+        "FP": 1,
+        "FN": 92,
+        "sensitivity": 0.95527,
+        "positive_predictivity": 0.99949,
+        "f1": 0.97688
+      },
+      {
+        "record_id": 108,
+        "lead": "MLII",
+        "reference_beats": 1823,
+        "detected_beats": 2355,
+        "TP": 1672,
+        "FP": 683,
+        "FN": 151,
+        "sensitivity": 0.91717,
+        "positive_predictivity": 0.70998,
+        "f1": 0.80038
+      },
+      {
+        "record_id": 109,
+        "lead": "MLII",
+        "reference_beats": 2534,
+        "detected_beats": 2528,
+        "TP": 2527,
+        "FP": 1,
+        "FN": 7,
+        "sensitivity": 0.99724,
+        "positive_predictivity": 0.9996,
+        "f1": 0.99842
+      },
+      {
+        "record_id": 111,
+        "lead": "MLII",
+        "reference_beats": 2132,
+        "detected_beats": 2125,
+        "TP": 2123,
+        "FP": 2,
+        "FN": 9,
+        "sensitivity": 0.99578,
+        "positive_predictivity": 0.99906,
+        "f1": 0.99742
+      },
+      {
+        "record_id": 112,
+        "lead": "MLII",
+        "reference_beats": 2549,
+        "detected_beats": 2542,
+        "TP": 2539,
+        "FP": 3,
+        "FN": 10,
+        "sensitivity": 0.99608,
+        "positive_predictivity": 0.99882,
+        "f1": 0.99745
+      },
+      {
+        "record_id": 113,
+        "lead": "MLII",
+        "reference_beats": 1795,
+        "detected_beats": 1795,
+        "TP": 1795,
+        "FP": 0,
+        "FN": 0,
+        "sensitivity": 1.0,
+        "positive_predictivity": 1.0,
+        "f1": 1.0
+      },
+      {
+        "record_id": 114,
+        "lead": "MLII",
+        "reference_beats": 1887,
+        "detected_beats": 1878,
+        "TP": 1878,
+        "FP": 0,
+        "FN": 9,
+        "sensitivity": 0.99523,
+        "positive_predictivity": 1.0,
+        "f1": 0.99761
+      },
+      {
+        "record_id": 115,
+        "lead": "MLII",
+        "reference_beats": 1961,
+        "detected_beats": 1953,
+        "TP": 1953,
+        "FP": 0,
+        "FN": 8,
+        "sensitivity": 0.99592,
+        "positive_predictivity": 1.0,
+        "f1": 0.99796
+      },
+      {
+        "record_id": 116,
+        "lead": "MLII",
+        "reference_beats": 2420,
+        "detected_beats": 2393,
+        "TP": 2390,
+        "FP": 3,
+        "FN": 30,
+        "sensitivity": 0.9876,
+        "positive_predictivity": 0.99875,
+        "f1": 0.99314
+      },
+      {
+        "record_id": 117,
+        "lead": "MLII",
+        "reference_beats": 1538,
+        "detected_beats": 1535,
+        "TP": 1535,
+        "FP": 0,
+        "FN": 3,
+        "sensitivity": 0.99805,
+        "positive_predictivity": 1.0,
+        "f1": 0.99902
+      },
+      {
+        "record_id": 118,
+        "lead": "MLII",
+        "reference_beats": 2300,
+        "detected_beats": 2283,
+        "TP": 2278,
+        "FP": 5,
+        "FN": 22,
+        "sensitivity": 0.99043,
+        "positive_predictivity": 0.99781,
+        "f1": 0.99411
+      },
+      {
+        "record_id": 119,
+        "lead": "MLII",
+        "reference_beats": 1991,
+        "detected_beats": 1988,
+        "TP": 1987,
+        "FP": 1,
+        "FN": 4,
+        "sensitivity": 0.99799,
+        "positive_predictivity": 0.9995,
+        "f1": 0.99874
+      },
+      {
+        "record_id": 121,
+        "lead": "MLII",
+        "reference_beats": 1875,
+        "detected_beats": 1868,
+        "TP": 1862,
+        "FP": 6,
+        "FN": 13,
+        "sensitivity": 0.99307,
+        "positive_predictivity": 0.99679,
+        "f1": 0.99492
+      },
+      {
+        "record_id": 122,
+        "lead": "MLII",
+        "reference_beats": 2478,
+        "detected_beats": 2476,
+        "TP": 2476,
+        "FP": 0,
+        "FN": 2,
+        "sensitivity": 0.99919,
+        "positive_predictivity": 1.0,
+        "f1": 0.9996
+      },
+      {
+        "record_id": 123,
+        "lead": "MLII",
+        "reference_beats": 1518,
+        "detected_beats": 1515,
+        "TP": 1515,
+        "FP": 0,
+        "FN": 3,
+        "sensitivity": 0.99802,
+        "positive_predictivity": 1.0,
+        "f1": 0.99901
+      },
+      {
+        "record_id": 124,
+        "lead": "MLII",
+        "reference_beats": 1621,
+        "detected_beats": 1612,
+        "TP": 1612,
+        "FP": 0,
+        "FN": 9,
+        "sensitivity": 0.99445,
+        "positive_predictivity": 1.0,
+        "f1": 0.99722
+      },
+      {
+        "record_id": 200,
+        "lead": "MLII",
+        "reference_beats": 2644,
+        "detected_beats": 2625,
+        "TP": 2592,
+        "FP": 33,
+        "FN": 52,
+        "sensitivity": 0.98033,
+        "positive_predictivity": 0.98743,
+        "f1": 0.98387
+      },
+      {
+        "record_id": 201,
+        "lead": "MLII",
+        "reference_beats": 2004,
+        "detected_beats": 1900,
+        "TP": 1900,
+        "FP": 0,
+        "FN": 104,
+        "sensitivity": 0.9481,
+        "positive_predictivity": 1.0,
+        "f1": 0.97336
+      },
+      {
+        "record_id": 202,
+        "lead": "MLII",
+        "reference_beats": 2138,
+        "detected_beats": 2125,
+        "TP": 2125,
+        "FP": 0,
+        "FN": 13,
+        "sensitivity": 0.99392,
+        "positive_predictivity": 1.0,
+        "f1": 0.99695
+      },
+      {
+        "record_id": 203,
+        "lead": "MLII",
+        "reference_beats": 3063,
+        "detected_beats": 3040,
+        "TP": 2937,
+        "FP": 103,
+        "FN": 126,
+        "sensitivity": 0.95886,
+        "positive_predictivity": 0.96612,
+        "f1": 0.96248
+      },
+      {
+        "record_id": 205,
+        "lead": "MLII",
+        "reference_beats": 2659,
+        "detected_beats": 2651,
+        "TP": 2651,
+        "FP": 0,
+        "FN": 8,
+        "sensitivity": 0.99699,
+        "positive_predictivity": 1.0,
+        "f1": 0.99849
+      },
+      {
+        "record_id": 207,
+        "lead": "MLII",
+        "reference_beats": 1877,
+        "detected_beats": 2334,
+        "TP": 1854,
+        "FP": 480,
+        "FN": 23,
+        "sensitivity": 0.98775,
+        "positive_predictivity": 0.79434,
+        "f1": 0.88055
+      },
+      {
+        "record_id": 208,
+        "lead": "MLII",
+        "reference_beats": 2987,
+        "detected_beats": 2941,
+        "TP": 2933,
+        "FP": 8,
+        "FN": 54,
+        "sensitivity": 0.98192,
+        "positive_predictivity": 0.99728,
+        "f1": 0.98954
+      },
+      {
+        "record_id": 209,
+        "lead": "MLII",
+        "reference_beats": 3031,
+        "detected_beats": 3009,
+        "TP": 3006,
+        "FP": 3,
+        "FN": 25,
+        "sensitivity": 0.99175,
+        "positive_predictivity": 0.999,
+        "f1": 0.99536
+      },
+      {
+        "record_id": 210,
+        "lead": "MLII",
+        "reference_beats": 2668,
+        "detected_beats": 2630,
+        "TP": 2601,
+        "FP": 29,
+        "FN": 67,
+        "sensitivity": 0.97489,
+        "positive_predictivity": 0.98897,
+        "f1": 0.98188
+      },
+      {
+        "record_id": 212,
+        "lead": "MLII",
+        "reference_beats": 2762,
+        "detected_beats": 2749,
+        "TP": 2748,
+        "FP": 1,
+        "FN": 14,
+        "sensitivity": 0.99493,
+        "positive_predictivity": 0.99964,
+        "f1": 0.99728
+      },
+      {
+        "record_id": 213,
+        "lead": "MLII",
+        "reference_beats": 3251,
+        "detected_beats": 3246,
+        "TP": 3245,
+        "FP": 1,
+        "FN": 6,
+        "sensitivity": 0.99815,
+        "positive_predictivity": 0.99969,
+        "f1": 0.99892
+      },
+      {
+        "record_id": 214,
+        "lead": "MLII",
+        "reference_beats": 2271,
+        "detected_beats": 2263,
+        "TP": 2257,
+        "FP": 6,
+        "FN": 14,
+        "sensitivity": 0.99384,
+        "positive_predictivity": 0.99735,
+        "f1": 0.99559
+      },
+      {
+        "record_id": 215,
+        "lead": "MLII",
+        "reference_beats": 3393,
+        "detected_beats": 3362,
+        "TP": 3358,
+        "FP": 4,
+        "FN": 35,
+        "sensitivity": 0.98968,
+        "positive_predictivity": 0.99881,
+        "f1": 0.99423
+      },
+      {
+        "record_id": 219,
+        "lead": "MLII",
+        "reference_beats": 2287,
+        "detected_beats": 2152,
+        "TP": 2152,
+        "FP": 0,
+        "FN": 135,
+        "sensitivity": 0.94097,
+        "positive_predictivity": 1.0,
+        "f1": 0.96959
+      },
+      {
+        "record_id": 220,
+        "lead": "MLII",
+        "reference_beats": 2052,
+        "detected_beats": 2048,
+        "TP": 2048,
+        "FP": 0,
+        "FN": 4,
+        "sensitivity": 0.99805,
+        "positive_predictivity": 1.0,
+        "f1": 0.99902
+      },
+      {
+        "record_id": 221,
+        "lead": "MLII",
+        "reference_beats": 2439,
+        "detected_beats": 2410,
+        "TP": 2410,
+        "FP": 0,
+        "FN": 29,
+        "sensitivity": 0.98811,
+        "positive_predictivity": 1.0,
+        "f1": 0.99402
+      },
+      {
+        "record_id": 222,
+        "lead": "MLII",
+        "reference_beats": 2498,
+        "detected_beats": 2492,
+        "TP": 2479,
+        "FP": 13,
+        "FN": 19,
+        "sensitivity": 0.99239,
+        "positive_predictivity": 0.99478,
+        "f1": 0.99359
+      },
+      {
+        "record_id": 223,
+        "lead": "MLII",
+        "reference_beats": 2615,
+        "detected_beats": 2490,
+        "TP": 2490,
+        "FP": 0,
+        "FN": 125,
+        "sensitivity": 0.9522,
+        "positive_predictivity": 1.0,
+        "f1": 0.97551
+      },
+      {
+        "record_id": 228,
+        "lead": "MLII",
+        "reference_beats": 2097,
+        "detected_beats": 2021,
+        "TP": 1928,
+        "FP": 93,
+        "FN": 169,
+        "sensitivity": 0.91941,
+        "positive_predictivity": 0.95398,
+        "f1": 0.93638
+      },
+      {
+        "record_id": 230,
+        "lead": "MLII",
+        "reference_beats": 2259,
+        "detected_beats": 2256,
+        "TP": 2255,
+        "FP": 1,
+        "FN": 4,
+        "sensitivity": 0.99823,
+        "positive_predictivity": 0.99956,
+        "f1": 0.99889
+      },
+      {
+        "record_id": 231,
+        "lead": "MLII",
+        "reference_beats": 1573,
+        "detected_beats": 1570,
+        "TP": 1570,
+        "FP": 0,
+        "FN": 3,
+        "sensitivity": 0.99809,
+        "positive_predictivity": 1.0,
+        "f1": 0.99905
+      },
+      {
+        "record_id": 232,
+        "lead": "MLII",
+        "reference_beats": 1815,
+        "detected_beats": 1786,
+        "TP": 1778,
+        "FP": 8,
+        "FN": 37,
+        "sensitivity": 0.97961,
+        "positive_predictivity": 0.99552,
+        "f1": 0.9875
+      },
+      {
+        "record_id": 233,
+        "lead": "MLII",
+        "reference_beats": 3081,
+        "detected_beats": 3075,
+        "TP": 3075,
+        "FP": 0,
+        "FN": 6,
+        "sensitivity": 0.99805,
+        "positive_predictivity": 1.0,
+        "f1": 0.99903
+      },
+      {
+        "record_id": 234,
+        "lead": "MLII",
+        "reference_beats": 2761,
+        "detected_beats": 2750,
+        "TP": 2750,
+        "FP": 0,
+        "FN": 11,
+        "sensitivity": 0.99602,
+        "positive_predictivity": 1.0,
+        "f1": 0.998
+      }
+    ]
+  },
+  "best_model_by_val_macro_f1": "hgb",
+  "best_model_test": {
+    "accuracy": 0.9516129032258065,
+    "balanced_accuracy": 0.5034605610537263,
+    "macro_f1": 0.45113731821687314,
+    "core4_macro_f1": 0.5587697021306025,
+    "core3_macro_f1": 0.7279871738099785,
+    "weighted_f1": 0.9589323349142116,
+    "per_class": {
+      "N": {
+        "precision": 0.9848385510572037,
+        "recall": 0.9683319903303788,
+        "f1": 0.9765155208841215,
+        "support": 12410
+      },
+      "S": {
+        "precision": 0.23110151187904968,
+        "recall": 0.6858974358974359,
+        "f1": 0.345718901453958,
+        "support": 156
+      },
+      "V": {
+        "precision": 0.9363484087102177,
+        "recall": 0.7851123595505618,
+        "f1": 0.854087089381207,
+        "support": 712
+      },
+      "F": {
+        "precision": 0.07692307692307693,
+        "recall": 0.043478260869565216,
+        "f1": 0.05555555555555555,
+        "support": 23
+      },
+      "Q": {
+        "precision": 0.01818181818181818,
+        "recall": 0.034482758620689655,
+        "f1": 0.023809523809523808,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        12017,
+        333,
+        7,
+        1,
+        52
+      ],
+      [
+        23,
+        107,
+        26,
+        0,
+        0
+      ],
+      [
+        123,
+        18,
+        559,
+        11,
+        1
+      ],
+      [
+        15,
+        1,
+        5,
+        1,
+        1
+      ],
+      [
+        24,
+        4,
+        0,
+        0,
+        1
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9848    0.9683    0.9765     12410\n           S     0.2311    0.6859    0.3457       156\n           V     0.9363    0.7851    0.8541       712\n           F     0.0769    0.0435    0.0556        23\n           Q     0.0182    0.0345    0.0238        29\n\n    accuracy                         0.9516     13330\n   macro avg     0.4495    0.5035    0.4511     13330\nweighted avg     0.9698    0.9516    0.9589     13330\n"
+  },
+  "val_results": {
+    "logreg": {
+      "accuracy": 0.8102382440786275,
+      "balanced_accuracy": 0.574106408883343,
+      "macro_f1": 0.36707119376942626,
+      "core4_macro_f1": 0.44795945512476704,
+      "core3_macro_f1": 0.5911794139765085,
+      "weighted_f1": 0.847643191497772,
+      "per_class": {
+        "N": {
+          "precision": 0.9805630026809652,
+          "recall": 0.8206587066271336,
+          "f1": 0.8935130654800855,
+          "support": 12479
+        },
+        "S": {
+          "precision": 0.06674473067915691,
+          "recall": 0.5135135135135135,
+          "f1": 0.11813471502590674,
+          "support": 111
+        },
+        "V": {
+          "precision": 0.5821350762527233,
+          "recall": 0.9461756373937678,
+          "f1": 0.7207984893444834,
+          "support": 1412
+        },
+        "F": {
+          "precision": 0.07114624505928854,
+          "recall": 0.04851752021563342,
+          "f1": 0.057692307692307696,
+          "support": 371
+        },
+        "Q": {
+          "precision": 0.023593466424682397,
+          "recall": 0.5416666666666666,
+          "f1": 0.04521739130434783,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          10241,
+          751,
+          789,
+          205,
+          493
+        ],
+        [
+          11,
+          57,
+          18,
+          19,
+          6
+        ],
+        [
+          4,
+          23,
+          1336,
+          11,
+          38
+        ],
+        [
+          187,
+          19,
+          146,
+          18,
+          1
+        ],
+        [
+          1,
+          4,
+          6,
+          0,
+          13
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9806    0.8207    0.8935     12479\n           S     0.0667    0.5135    0.1181       111\n           V     0.5821    0.9462    0.7208      1412\n           F     0.0711    0.0485    0.0577       371\n           Q     0.0236    0.5417    0.0452        24\n\n    accuracy                         0.8102     14397\n   macro avg     0.3448    0.5741    0.3671     14397\nweighted avg     0.9094    0.8102    0.8476     14397\n"
+    },
+    "rf": {
+      "accuracy": 0.9196360352851288,
+      "balanced_accuracy": 0.38642606831601733,
+      "macro_f1": 0.34838083176431855,
+      "core4_macro_f1": 0.4361649141673226,
+      "core3_macro_f1": 0.5938909783613724,
+      "weighted_f1": 0.9086657257044577,
+      "per_class": {
+        "N": {
+          "precision": 0.9700466486619199,
+          "recall": 0.9498357240163474,
+          "f1": 0.9598348044376063,
+          "support": 12479
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 111
+        },
+        "V": {
+          "precision": 0.6496487119437939,
+          "recall": 0.9822946175637394,
+          "f1": 0.7820693543839865,
+          "support": 1412
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 371
+        },
+        "Q": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          11853,
+          42,
+          584,
+          0,
+          0
+        ],
+        [
+          75,
+          0,
+          36,
+          0,
+          0
+        ],
+        [
+          24,
+          0,
+          1387,
+          0,
+          1
+        ],
+        [
+          253,
+          0,
+          118,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          10,
+          0,
+          0
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9700    0.9498    0.9598     12479\n           S     0.0000    0.0000    0.0000       111\n           V     0.6496    0.9823    0.7821      1412\n           F     0.0000    0.0000    0.0000       371\n           Q     0.0000    0.0000    0.0000        24\n\n    accuracy                         0.9196     14397\n   macro avg     0.3239    0.3864    0.3484     14397\nweighted avg     0.9045    0.9196    0.9087     14397\n"
+    },
+    "hgb": {
+      "accuracy": 0.8638605264985761,
+      "balanced_accuracy": 0.5364823520324766,
+      "macro_f1": 0.4038129170552317,
+      "core4_macro_f1": 0.4631861758584774,
+      "core3_macro_f1": 0.6086188899660695,
+      "weighted_f1": 0.8786990763963896,
+      "per_class": {
+        "N": {
+          "precision": 0.97872150997151,
+          "recall": 0.8809199455084542,
+          "f1": 0.9272489561806756,
+          "support": 12479
+        },
+        "S": {
+          "precision": 0.06995884773662552,
+          "recall": 0.4594594594594595,
+          "f1": 0.12142857142857143,
+          "support": 111
+        },
+        "V": {
+          "precision": 0.5904392764857881,
+          "recall": 0.9709631728045326,
+          "f1": 0.7343331547937868,
+          "support": 1412
+        },
+        "F": {
+          "precision": 0.32558139534883723,
+          "recall": 0.03773584905660377,
+          "f1": 0.06763285024154589,
+          "support": 371
+        },
+        "Q": {
+          "precision": 0.11267605633802817,
+          "recall": 0.3333333333333333,
+          "f1": 0.16842105263157894,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          10993,
+          642,
+          766,
+          27,
+          51
+        ],
+        [
+          33,
+          51,
+          24,
+          0,
+          3
+        ],
+        [
+          7,
+          23,
+          1371,
+          2,
+          9
+        ],
+        [
+          193,
+          11,
+          153,
+          14,
+          0
+        ],
+        [
+          6,
+          2,
+          8,
+          0,
+          8
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9787    0.8809    0.9272     12479\n           S     0.0700    0.4595    0.1214       111\n           V     0.5904    0.9710    0.7343      1412\n           F     0.3256    0.0377    0.0676       371\n           Q     0.1127    0.3333    0.1684        24\n\n    accuracy                         0.8639     14397\n   macro avg     0.4155    0.5365    0.4038     14397\nweighted avg     0.9154    0.8639    0.8787     14397\n"
+    },
+    "svm": {
+      "accuracy": 0.8682364381468362,
+      "balanced_accuracy": 0.45962616232313486,
+      "macro_f1": 0.39765966946419656,
+      "core4_macro_f1": 0.4871637466201174,
+      "core3_macro_f1": 0.6143133851618124,
+      "weighted_f1": 0.8842066970078941,
+      "per_class": {
+        "N": {
+          "precision": 0.978333922886452,
+          "recall": 0.886529369340492,
+          "f1": 0.9301719426577543,
+          "support": 12479
+        },
+        "S": {
+          "precision": 0.08496732026143791,
+          "recall": 0.23423423423423423,
+          "f1": 0.12470023980815348,
+          "support": 111
+        },
+        "V": {
+          "precision": 0.614292258360055,
+          "recall": 0.9497167138810199,
+          "f1": 0.7460361613351878,
+          "support": 1412
+        },
+        "F": {
+          "precision": 0.11979166666666667,
+          "recall": 0.18598382749326145,
+          "f1": 0.1457233368532207,
+          "support": 371
+        },
+        "Q": {
+          "precision": 0.041666666666666664,
+          "recall": 0.041666666666666664,
+          "f1": 0.041666666666666664,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          11063,
+          274,
+          658,
+          462,
+          22
+        ],
+        [
+          16,
+          26,
+          24,
+          45,
+          0
+        ],
+        [
+          67,
+          3,
+          1341,
+          0,
+          1
+        ],
+        [
+          144,
+          0,
+          158,
+          69,
+          0
+        ],
+        [
+          18,
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9783    0.8865    0.9302     12479\n           S     0.0850    0.2342    0.1247       111\n           V     0.6143    0.9497    0.7460      1412\n           F     0.1198    0.1860    0.1457       371\n           Q     0.0417    0.0417    0.0417        24\n\n    accuracy                         0.8682     14397\n   macro avg     0.3678    0.4596    0.3977     14397\nweighted avg     0.9121    0.8682    0.8842     14397\n"
+    }
+  },
+  "test_results": {
+    "logreg": {
+      "accuracy": 0.808702175543886,
+      "balanced_accuracy": 0.4846202868383413,
+      "macro_f1": 0.3455806043493534,
+      "core4_macro_f1": 0.42743427096284015,
+      "core3_macro_f1": 0.5710937478455047,
+      "weighted_f1": 0.875391330081438,
+      "per_class": {
+        "N": {
+          "precision": 0.9851816443594646,
+          "recall": 0.830378726833199,
+          "f1": 0.9011805859204197,
+          "support": 12410
+        },
+        "S": {
+          "precision": 0.09287054409005628,
+          "recall": 0.6346153846153846,
+          "f1": 0.16202945990180032,
+          "support": 156
+        },
+        "V": {
+          "precision": 0.8789346246973365,
+          "recall": 0.5098314606741573,
+          "f1": 0.6453333333333333,
+          "support": 712
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23
+        },
+        "Q": {
+          "precision": 0.00989345509893455,
+          "recall": 0.4482758620689655,
+          "f1": 0.0193596425912137,
+          "support": 29
+        }
+      },
+      "confusion_matrix": [
+        [
+          10305,
+          841,
+          14,
+          58,
+          1192
+        ],
+        [
+          19,
+          99,
+          32,
+          0,
+          6
+        ],
+        [
+          115,
+          114,
+          363,
+          19,
+          101
+        ],
+        [
+          11,
+          6,
+          4,
+          0,
+          2
+        ],
+        [
+          10,
+          6,
+          0,
+          0,
+          13
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9852    0.8304    0.9012     12410\n           S     0.0929    0.6346    0.1620       156\n           V     0.8789    0.5098    0.6453       712\n           F     0.0000    0.0000    0.0000        23\n           Q     0.0099    0.4483    0.0194        29\n\n    accuracy                         0.8087     13330\n   macro avg     0.3934    0.4846    0.3456     13330\nweighted avg     0.9652    0.8087    0.8754     13330\n"
+    },
+    "rf": {
+      "accuracy": 0.9569392348087021,
+      "balanced_accuracy": 0.31791756190523945,
+      "macro_f1": 0.361336996704461,
+      "core4_macro_f1": 0.45195111230652296,
+      "core3_macro_f1": 0.6034601934093216,
+      "weighted_f1": 0.9466815483559038,
+      "per_class": {
+        "N": {
+          "precision": 0.9574418784274349,
+          "recall": 0.9988718775181306,
+          "f1": 0.977718184327799,
+          "support": 12410
+        },
+        "S": {
+          "precision": 0.68,
+          "recall": 0.10897435897435898,
+          "f1": 0.1878453038674033,
+          "support": 156
+        },
+        "V": {
+          "precision": 0.9581005586592178,
+          "recall": 0.48174157303370785,
+          "f1": 0.6411214953271028,
+          "support": 712
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23
+        },
+        "Q": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 29
+        }
+      },
+      "confusion_matrix": [
+        [
+          12396,
+          4,
+          10,
+          0,
+          0
+        ],
+        [
+          137,
+          17,
+          2,
+          0,
+          0
+        ],
+        [
+          365,
+          4,
+          343,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          29,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9574    0.9989    0.9777     12410\n           S     0.6800    0.1090    0.1878       156\n           V     0.9581    0.4817    0.6411       712\n           F     0.0000    0.0000    0.0000        23\n           Q     0.0000    0.0000    0.0000        29\n\n    accuracy                         0.9569     13330\n   macro avg     0.5191    0.3179    0.3613     13330\nweighted avg     0.9505    0.9569    0.9467     13330\n"
+    },
+    "hgb": {
+      "accuracy": 0.9516129032258065,
+      "balanced_accuracy": 0.5034605610537263,
+      "macro_f1": 0.45113731821687314,
+      "core4_macro_f1": 0.5587697021306025,
+      "core3_macro_f1": 0.7279871738099785,
+      "weighted_f1": 0.9589323349142116,
+      "per_class": {
+        "N": {
+          "precision": 0.9848385510572037,
+          "recall": 0.9683319903303788,
+          "f1": 0.9765155208841215,
+          "support": 12410
+        },
+        "S": {
+          "precision": 0.23110151187904968,
+          "recall": 0.6858974358974359,
+          "f1": 0.345718901453958,
+          "support": 156
+        },
+        "V": {
+          "precision": 0.9363484087102177,
+          "recall": 0.7851123595505618,
+          "f1": 0.854087089381207,
+          "support": 712
+        },
+        "F": {
+          "precision": 0.07692307692307693,
+          "recall": 0.043478260869565216,
+          "f1": 0.05555555555555555,
+          "support": 23
+        },
+        "Q": {
+          "precision": 0.01818181818181818,
+          "recall": 0.034482758620689655,
+          "f1": 0.023809523809523808,
+          "support": 29
+        }
+      },
+      "confusion_matrix": [
+        [
+          12017,
+          333,
+          7,
+          1,
+          52
+        ],
+        [
+          23,
+          107,
+          26,
+          0,
+          0
+        ],
+        [
+          123,
+          18,
+          559,
+          11,
+          1
+        ],
+        [
+          15,
+          1,
+          5,
+          1,
+          1
+        ],
+        [
+          24,
+          4,
+          0,
+          0,
+          1
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9848    0.9683    0.9765     12410\n           S     0.2311    0.6859    0.3457       156\n           V     0.9363    0.7851    0.8541       712\n           F     0.0769    0.0435    0.0556        23\n           Q     0.0182    0.0345    0.0238        29\n\n    accuracy                         0.9516     13330\n   macro avg     0.4495    0.5035    0.4511     13330\nweighted avg     0.9698    0.9516    0.9589     13330\n"
+    },
+    "svm": {
+      "accuracy": 0.9390847711927982,
+      "balanced_accuracy": 0.43885638536762983,
+      "macro_f1": 0.4185408802526796,
+      "core4_macro_f1": 0.5238374613803757,
+      "core3_macro_f1": 0.6965174161788675,
+      "weighted_f1": 0.9461492022613128,
+      "per_class": {
+        "N": {
+          "precision": 0.9721816707218167,
+          "recall": 0.965914585012087,
+          "f1": 0.9690379951495554,
+          "support": 12410
+        },
+        "S": {
+          "precision": 0.27848101265822783,
+          "recall": 0.5641025641025641,
+          "f1": 0.3728813559322034,
+          "support": 156
+        },
+        "V": {
+          "precision": 0.9208333333333333,
+          "recall": 0.6207865168539326,
+          "f1": 0.7416107382550335,
+          "support": 712
+        },
+        "F": {
+          "precision": 0.005128205128205128,
+          "recall": 0.043478260869565216,
+          "f1": 0.009174311926605505,
+          "support": 23
+        },
+        "Q": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 29
+        }
+      },
+      "confusion_matrix": [
+        [
+          11987,
+          211,
+          10,
+          193,
+          9
+        ],
+        [
+          43,
+          88,
+          25,
+          0,
+          0
+        ],
+        [
+          255,
+          14,
+          442,
+          1,
+          0
+        ],
+        [
+          18,
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          27,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9722    0.9659    0.9690     12410\n           S     0.2785    0.5641    0.3729       156\n           V     0.9208    0.6208    0.7416       712\n           F     0.0051    0.0435    0.0092        23\n           Q     0.0000    0.0000    0.0000        29\n\n    accuracy                         0.9391     13330\n   macro avg     0.4353    0.4389    0.4185     13330\nweighted avg     0.9575    0.9391    0.9461     13330\n"
+    }
+  },
+  "ablation_unweighted_rf": {
+    "accuracy": 0.9553638409602401,
+    "balanced_accuracy": 0.3138721653873896,
+    "macro_f1": 0.3559947330618019,
+    "core4_macro_f1": 0.44587271670217166,
+    "core3_macro_f1": 0.5949775176607978,
+    "weighted_f1": 0.9449328739003626,
+    "per_class": {
+      "N": {
+        "precision": 0.9565318097591106,
+        "recall": 0.9983078162771958,
+        "f1": 0.976973424808769,
+        "support": 12410
+      },
+      "S": {
+        "precision": 0.5151515151515151,
+        "recall": 0.10897435897435898,
+        "f1": 0.17989417989417988,
+        "support": 156
+      },
+      "V": {
+        "precision": 0.9563953488372093,
+        "recall": 0.46207865168539325,
+        "f1": 0.6231060606060606,
+        "support": 712
+      },
+      "F": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 23
+      },
+      "Q": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        12389,
+        11,
+        9,
+        0,
+        1
+      ],
+      [
+        135,
+        17,
+        4,
+        0,
+        0
+      ],
+      [
+        380,
+        3,
+        329,
+        0,
+        0
+      ],
+      [
+        22,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        26,
+        2,
+        1,
+        0,
+        0
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n           N     0.9565    0.9983    0.9770     12410\n           S     0.5152    0.1090    0.1799       156\n           V     0.9564    0.4621    0.6231       712\n           F     0.0000    0.0000    0.0000        23\n           Q     0.0000    0.0000    0.0000        29\n\n    accuracy                         0.9554     13330\n   macro avg     0.4856    0.3139    0.3560     13330\nweighted avg     0.9476    0.9554    0.9449     13330\n"
+  },
+  "cv": {
+    "model": "hgb",
+    "folds": [
+      {
+        "fold": 1,
+        "n_train": 80833,
+        "n_test": 19166,
+        "macro_f1": 0.43967,
+        "accuracy": 0.91589,
+        "weighted_f1": 0.93393
+      },
+      {
+        "fold": 2,
+        "n_train": 79562,
+        "n_test": 20437,
+        "macro_f1": 0.50794,
+        "accuracy": 0.94745,
+        "weighted_f1": 0.95007
+      },
+      {
+        "fold": 3,
+        "n_train": 80266,
+        "n_test": 19733,
+        "macro_f1": 0.42168,
+        "accuracy": 0.83986,
+        "weighted_f1": 0.88228
+      },
+      {
+        "fold": 4,
+        "n_train": 80873,
+        "n_test": 19126,
+        "macro_f1": 0.4119,
+        "accuracy": 0.84895,
+        "weighted_f1": 0.87784
+      },
+      {
+        "fold": 5,
+        "n_train": 78462,
+        "n_test": 21537,
+        "macro_f1": 0.37864,
+        "accuracy": 0.83062,
+        "weighted_f1": 0.84973
+      }
+    ],
+    "macro_f1_mean": 0.43196599999999996,
+    "macro_f1_std": 0.0428567584401807
+  },
+  "fixed_point_sweep": [
+    {
+      "bits": 8,
+      "qmax": 127,
+      "scale": 5.8555,
+      "macro_f1": 0.4509865780117036,
+      "accuracy": 0.9506376594148537,
+      "balanced_accuracy": 0.5069000334079465
+    },
+    {
+      "bits": 10,
+      "qmax": 511,
+      "scale": 5.8555,
+      "macro_f1": 0.45074523227849667,
+      "accuracy": 0.9518379594898725,
+      "balanced_accuracy": 0.5025077567544454
+    },
+    {
+      "bits": 12,
+      "qmax": 2047,
+      "scale": 5.8555,
+      "macro_f1": 0.45132573757337796,
+      "accuracy": 0.9519879969992499,
+      "balanced_accuracy": 0.5025399888253559
+    },
+    {
+      "bits": 14,
+      "qmax": 8191,
+      "scale": 5.8555,
+      "macro_f1": 0.44781569735513155,
+      "accuracy": 0.950337584396099,
+      "balanced_accuracy": 0.4992148458367483
+    },
+    {
+      "bits": 16,
+      "qmax": 32767,
+      "scale": 5.8555,
+      "macro_f1": 0.45267005374703073,
+      "accuracy": 0.9522880720180045,
+      "balanced_accuracy": 0.5049295195775698
+    }
+  ],
+  "elapsed_seconds": 60.8
+}

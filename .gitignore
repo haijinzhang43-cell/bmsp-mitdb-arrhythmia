@@ -1,0 +1,15 @@
+# 数据与本地依赖（不入库）
+data/
+.pydeps/
+.scratch*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
