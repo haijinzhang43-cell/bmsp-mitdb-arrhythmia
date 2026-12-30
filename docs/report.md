@@ -6,10 +6,10 @@
 | --- | --- |
 | Course | Biomedical Signal Processing (BMSP Project v2), Fall 2026 |
 | Instructor | Dr. DUAN Fang, Huaqiao University |
-| Student Name | [YOUR NAME] |
-| Student ID | [YOUR STUDENT ID] |
+| Student Name | Zhang Haijin |
+| Student ID | 2315102039 |
 | Project Title | Arrhythmia Beat Classification from the MIT-BIH Arrhythmia Database and Embedded Fixed-Point Evaluation |
-| Submission Date | [SUBMISSION DATE] |
+| Submission Date | December 30, 2026 |
 | Mode of Work | Independently designed, implemented, and written |
 | Dataset | MIT-BIH Arrhythmia Database v1.0.0 (PhysioNet, public) |
 | Code Repository | https://github.com/haijinzhang43-cell/bmsp-mitdb-arrhythmia |
