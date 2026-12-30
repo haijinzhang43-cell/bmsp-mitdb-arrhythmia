@@ -13,3 +13,9 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# 本地构建中间物与中文草稿（公开仓库仅保留英文交付物）
+.workbuddy/
+output/
+tools/preview/
+docs/实验报告.*

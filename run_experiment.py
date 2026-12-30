@@ -191,7 +191,7 @@ def main():
     evaluation.plot_model_comparison(comparison_rows, out_dir / "fig03_model_comparison.png")
     evaluation.plot_confusion_matrix(
         best_test["confusion_matrix"], out_dir / "fig04_confusion_matrix.png",
-        title=f"测试集混淆矩阵 — {best_name}（行归一）",
+        title=f"Test-Set Confusion Matrix — {best_name} (Row-Normalized)",
     )
 
     # RF 特征重要性（用于解释模型的生理合理性）
