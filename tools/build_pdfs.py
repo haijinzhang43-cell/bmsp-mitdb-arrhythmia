@@ -17,6 +17,7 @@ h1 { font-size: 17pt; color: #12365a; margin-top: 0pt; margin-bottom: 8pt; }
 h2 { font-size: 13pt; color: #12365a; margin-top: 14pt; margin-bottom: 6pt; border-bottom: 0.5pt solid #c8d4e0; }
 h3 { font-size: 11pt; color: #1f4e79; margin-top: 11pt; margin-bottom: 4pt; }
 p { margin: 4pt 0pt; }
+.item { margin: 3pt 0pt; }
 ul, ol { margin: 4pt 0pt; }
 li { margin: 2pt 0pt; }
 table { border-collapse: collapse; width: 100%; font-size: 8.8pt; margin: 6pt 0pt; }
@@ -153,16 +154,22 @@ def render(md_lines: list[str], cover: bool = False) -> str:
 
         if re.match(r"^[-*]\s+", s) or re.match(r"^\d+\.\s+", s):
             ordered = bool(re.match(r"^\d+\.\s+", s))
-            tag = "ol" if ordered else "ul"
             items = []
             while i < len(md_lines):
                 cur = md_lines[i].strip()
                 mo = re.match(r"^(\d+\.|-|\*)\s+(.+)$", cur)
                 if not mo or bool(re.match(r"^\d+\.\s+", cur)) != ordered:
                     break
-                items.append(f"<li>{inline(mo.group(2))}</li>")
+                items.append(mo.group(2))
                 i += 1
-            out.append(f"<{tag}>" + "".join(items) + f"</{tag}>")
+            if ordered:
+                out.append("<ol>" + "".join(f"<li>{inline(t)}</li>" for t in items) + "</ol>")
+            else:
+                # Academic report style: parenthesized numbering, no round bullet dots
+                out.append("".join(
+                    f"<p class='item'>({k}) {inline(t)}</p>"
+                    for k, t in enumerate(items, 1)
+                ))
             continue
 
         # Regular paragraph (join continuation lines)
