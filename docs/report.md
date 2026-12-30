@@ -12,7 +12,7 @@
 | Submission Date | [SUBMISSION DATE] |
 | Mode of Work | Independently designed, implemented, and written |
 | Dataset | MIT-BIH Arrhythmia Database v1.0.0 (PhysioNet, public) |
-| Code Repository | [GITHUB REPOSITORY URL] |
+| Code Repository | https://github.com/haijinzhang43-cell/bmsp-mitdb-arrhythmia |
 | Reproducibility Environment | Python 3.13, NumPy 2.5, SciPy 1.18, scikit-learn 1.10, wfdb 7.0 |
 | Random Seed | 42 |
 
